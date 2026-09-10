@@ -9,5 +9,5 @@ Thank You for taking the time to view my GitHub Profile.
 ## Social media
 
 [<img width = '32px' align= 'center' src="https://icon-library.com/images/twitter-circle-icon-png/twitter-circle-icon-png-16.jpg"/>](https://twitter.com/simo_goodia)  &nbsp;  [<img width = '32px' align= 'center' src="https://pbs.twimg.com/profile_images/1470438241862049802/tNH-hoNz_400x400.jpg"/>](https://www.linkedin.com/in/simogoodia/)
-## 💬 Contact me if you need any services for web front
-contact@simo-goodia.com
+## 💬 Contact me if you need any services for web
+t.me/simo_goodia
