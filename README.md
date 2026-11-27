@@ -22,7 +22,7 @@ I use GitHub to document my learning journey and share the projects I build alon
 
 📫 Connect With Me
 
-- Telegram: "@simo_goodia" (https://t.me/simo_goodia)
+- Telegram: (https://t.me/simo_goodia)
 
 ---
 
