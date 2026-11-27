@@ -28,8 +28,6 @@ I enjoy turning ideas into real projects and sharing my development journey here
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=simogoodia&show_icons=true&theme=tokyonight)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=simogoodia&layout=compact&theme=tokyonight)
 
 Keep learning. Keep building. Never stop improving. 🚀
