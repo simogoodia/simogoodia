@@ -13,7 +13,7 @@ A passionate developer who enjoys building projects, learning new technologies, 
 🛠️ Technologies & Tools
 
 - Languages: C++, C#, JS, React...
-- Tools: Visual Studio, Git & GitHub
+- Tools: Visual Studio, VS Code, Git & GitHub...
 - Currently Exploring: Backend Development
 
 📂 Projects
