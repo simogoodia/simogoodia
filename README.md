@@ -1,13 +1,29 @@
-### Hi there 👋
+Hi there! 👋
 
-Thank You for taking the time to view my GitHub Profile.
+I'm Simo Goodia, a passionate developer who enjoys learning, building, and solving problems through code.
 
-- 🔭 I'm a Frontend Developer, but also write C++
-- 👯 I've built multiple projects some y'll find here and some here 👉 in [CodePen](https://codepen.io/simogoodia)
-- 🧑‍💻 I'm currently studying and training to become a <strong>Full Stack Developer</strong>
+💻 About Me
 
-## Social media
+- 🔹 Currently learning C++ and strengthening my programming fundamentals.
+- 🔹 Interested in Backend Development and software engineering.
+- 🔹 Building projects to improve my problem-solving and development skills.
+- 🔹 Working towards becoming a Full Stack Developer.
+- 🔹 Always learning and looking for new challenges.
 
-[<img width = '32px' align= 'center' src="https://icon-library.com/images/twitter-circle-icon-png/twitter-circle-icon-png-16.jpg"/>](https://twitter.com/simo_goodia)  &nbsp;  [<img width = '32px' align= 'center' src="https://pbs.twimg.com/profile_images/1470438241862049802/tNH-hoNz_400x400.jpg"/>](https://www.linkedin.com/in/simogoodia/)
-## 💬 Contact me if you need any services for web
-t.me/simo_goodia
+🛠️ Technologies & Tools
+
+- Languages: C++, C#
+- Tools: Visual Studio, Git, GitHub
+- Currently Exploring: Backend Development
+
+📂 My Projects
+
+I use GitHub to document my learning journey and share the projects I build along the way.
+
+📫 Connect With Me
+
+- Telegram: "@simo_goodia" (https://t.me/simo_goodia)
+
+---
+
+"Consistency is the key to progress. Keep learning, keep building." 🚀
