@@ -1,29 +1,29 @@
-Hi there! 👋
+Hi there! 👋 I'm Simo Goodia
 
-I'm Simo Goodia, a passionate developer who enjoys learning, building, and solving problems through code.
+A passionate developer who enjoys building projects, learning new technologies, and solving problems through code.
 
 💻 About Me
 
-- 🔹 Currently learning C++ and strengthening my programming fundamentals.
-- 🔹 Interested in Backend Development and software engineering.
-- 🔹 Building projects to improve my problem-solving and development skills.
-- 🔹 Working towards becoming a Full Stack Developer.
-- 🔹 Always learning and looking for new challenges.
+- ⚛️ Experienced in Frontend Development with JavaScript and React.
+- ⚙️ Currently focusing on C++ and strengthening my programming fundamentals.
+- 🔧 Interested in Backend Development and software engineering.
+- 🚀 Working towards becoming a Full Stack Developer.
+- 📚 Always learning, building, and improving my skills.
 
 🛠️ Technologies & Tools
 
-- Languages: C++, C#
-- Tools: Visual Studio, Git, GitHub
+- Languages: C++, C#, JS, React...
+- Tools: Visual Studio, Git & GitHub
 - Currently Exploring: Backend Development
 
-📂 My Projects
+📂 Projects
 
-I use GitHub to document my learning journey and share the projects I build along the way.
+I enjoy turning ideas into real projects and sharing my development journey here on GitHub.
 
 📫 Connect With Me
 
-- Telegram: (https://t.me/simo_goodia)
+- Telegram: "@simo_goodia" (https://t.me/simo_goodia)
 
 ---
 
-"Consistency is the key to progress. Keep learning, keep building." 🚀
+Keep learning. Keep building. Never stop improving. 🚀
